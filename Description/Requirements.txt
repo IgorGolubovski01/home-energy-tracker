@@ -1,0 +1,18 @@
+Requirements
+-Track daily/hourly energy consumption per device or room
+-View trends over time
+-Get alerts for anomalies (e.g. high consumption)
+-Receive AI powered tips to reduce energy usage
+-Simulate or accept IoT/sensor data in real time
+
+Assumption
+Users: 500.000					Total number of devices = 500k x 5 = 2.5M
+Devices per user: 5				Readings per minute = 2.5M
+Reading per device: 1 per minute		Readings per day  = 3.6B
+Each reading -> 1 database insert		Size of each reading = 72 bytes
+
+Storage required per day = 3.6B x 72 bytes = 259 GB/day
+Storage required per month - 8 TB/month
+Write throughput = 2.5M/60 = 41.6k inserts / second
+
+
