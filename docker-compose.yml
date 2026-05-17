@@ -4,8 +4,8 @@ services:
     container_name: mysql
     restart: always
     environment:
-        MYSQL_ROOT_PASSWORD: ${DOCKER_COMPOSE_PASSWORD}
-        MYSQL_DATABASE: ${DOCKER_COMPOSE_DATABASE}
+      MYSQL_ROOT_PASSWORD: ${DOCKER_COMPOSE_PASSWORD}
+      MYSQL_DATABASE: ${DOCKER_COMPOSE_DATABASE}
     ports:
         - "3307:3306"
     volumes:

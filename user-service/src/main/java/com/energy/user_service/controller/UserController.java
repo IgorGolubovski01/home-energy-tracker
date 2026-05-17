@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/api/v1/user")
 @RequiredArgsConstructor
 public class UserController {
-
+    //TODO add Exception Handler
     private final UserService userService;
 
     @PostMapping
