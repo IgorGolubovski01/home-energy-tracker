@@ -141,7 +141,7 @@
         <entry key="6">
           <value>
             <ReqHistory>
-              <option name="body" value="{&#10;  &quot;id&quot;: 0,&#10;  &quot;name&quot;: &quot;&quot;,&#10;  &quot;surname&quot;: &quot;&quot;,&#10;  &quot;email&quot;: &quot;&quot;,&#10;  &quot;address&quot;: &quot;&quot;,&#10;  &quot;alerting&quot;: false,&#10;  &quot;energyAlertingThreshold&quot;: 0&#10;}" />
+              <option name="body" value="{&#10;  &quot;deviceId&quot;: 15,&#10;  &quot;energyConsumed&quot;: 0.033,&#10;  &quot;timestamp&quot;: {&#10;    &quot;seconds&quot;: 0,&#10;    &quot;nanos&quot;: 0&#10;  }&#10;}" />
               <option name="contentType" value="application/json" />
               <option name="fileNames">
                 <array />
@@ -151,24 +151,22 @@
                   <entry key="Content-Type" value="application/json" />
                 </map>
               </option>
-              <option name="host" value="http://127.0.0.1:8080" />
+              <option name="host" value="http://127.0.0.1:8082/api/v1/ingestion" />
               <option name="id" value="6" />
-              <option name="method" value="PUT" />
+              <option name="method" value="POST" />
               <option name="params">
-                <map>
-                  <entry key="id" value="0" />
-                </map>
+                <map />
               </option>
-              <option name="res" value="User not found" />
-              <option name="time" value="2026-05-16 19:08:22" />
-              <option name="uri" value="/api/v1/user/99" />
+              <option name="res" value="&lt;html&gt;&lt;body&gt;&lt;h1&gt;Whitelabel Error Page&lt;/h1&gt;&lt;p&gt;This application has no explicit mapping for /error, so you are seeing this as a fallback.&lt;/p&gt;&lt;div id='created'&gt;Mon May 18 17:19:22 CEST 2026&lt;/div&gt;&lt;div&gt;There was an unexpected error (type=Bad Request, status=400).&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;" />
+              <option name="time" value="2026-05-18 17:19:22" />
+              <option name="uri" value="" />
             </ReqHistory>
           </value>
         </entry>
         <entry key="7">
           <value>
             <ReqHistory>
-              <option name="body" value="{&#10;  &quot;id&quot;: 0,&#10;  &quot;name&quot;: &quot;&quot;,&#10;  &quot;surname&quot;: &quot;&quot;,&#10;  &quot;email&quot;: &quot;&quot;,&#10;  &quot;address&quot;: &quot;&quot;,&#10;  &quot;alerting&quot;: false,&#10;  &quot;energyAlertingThreshold&quot;: 0&#10;}" />
+              <option name="body" value="{&#10;  &quot;deviceId&quot;: 15,&#10;  &quot;energyConsumed&quot;: 0.033,&#10;  &quot;timestamp&quot;: {&#10;    &quot;seconds&quot;: 1779062400,&#10;    &quot;nanos&quot;: 0&#10;  }&#10;}" />
               <option name="contentType" value="application/json" />
               <option name="fileNames">
                 <array />
@@ -178,24 +176,22 @@
                   <entry key="Content-Type" value="application/json" />
                 </map>
               </option>
-              <option name="host" value="http://127.0.0.1:8080" />
+              <option name="host" value="http://127.0.0.1:8082/api/v1/ingestion" />
               <option name="id" value="7" />
-              <option name="method" value="PUT" />
+              <option name="method" value="POST" />
               <option name="params">
-                <map>
-                  <entry key="id" value="0" />
-                </map>
+                <map />
               </option>
-              <option name="res" value="User not found" />
-              <option name="time" value="2026-05-16 19:08:29" />
-              <option name="uri" value="/api/v1/user/99" />
+              <option name="res" value="&lt;html&gt;&lt;body&gt;&lt;h1&gt;Whitelabel Error Page&lt;/h1&gt;&lt;p&gt;This application has no explicit mapping for /error, so you are seeing this as a fallback.&lt;/p&gt;&lt;div id='created'&gt;Mon May 18 17:21:54 CEST 2026&lt;/div&gt;&lt;div&gt;There was an unexpected error (type=Bad Request, status=400).&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;" />
+              <option name="time" value="2026-05-18 17:21:54" />
+              <option name="uri" value="" />
             </ReqHistory>
           </value>
         </entry>
         <entry key="8">
           <value>
             <ReqHistory>
-              <option name="body" value="{&#10;  &quot;id&quot;: 0,&#10;  &quot;name&quot;: &quot;&quot;,&#10;  &quot;surname&quot;: &quot;&quot;,&#10;  &quot;email&quot;: &quot;&quot;,&#10;  &quot;address&quot;: &quot;&quot;,&#10;  &quot;alerting&quot;: false,&#10;  &quot;energyAlertingThreshold&quot;: 0&#10;}" />
+              <option name="body" value="{&#10;  &quot;deviceId&quot;: 15,&#10;  &quot;energyConsumed&quot;: 0.033,&#10;  &quot;timestamp&quot;: {&#10;    &quot;seconds&quot;: &quot;1779062400&quot;,&#10;    &quot;nanos&quot;: &quot;0&quot;&#10;  }&#10;}" />
               <option name="contentType" value="application/json" />
               <option name="fileNames">
                 <array />
@@ -205,24 +201,22 @@
                   <entry key="Content-Type" value="application/json" />
                 </map>
               </option>
-              <option name="host" value="http://127.0.0.1:8080" />
+              <option name="host" value="http://127.0.0.1:8082/api/v1/ingestion" />
               <option name="id" value="8" />
-              <option name="method" value="PUT" />
+              <option name="method" value="POST" />
               <option name="params">
-                <map>
-                  <entry key="id" value="0" />
-                </map>
+                <map />
               </option>
-              <option name="res" value="User not found" />
-              <option name="time" value="2026-05-16 19:09:20" />
-              <option name="uri" value="/api/v1/user/99" />
+              <option name="res" value="&lt;html&gt;&lt;body&gt;&lt;h1&gt;Whitelabel Error Page&lt;/h1&gt;&lt;p&gt;This application has no explicit mapping for /error, so you are seeing this as a fallback.&lt;/p&gt;&lt;div id='created'&gt;Mon May 18 17:23:18 CEST 2026&lt;/div&gt;&lt;div&gt;There was an unexpected error (type=Bad Request, status=400).&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;" />
+              <option name="time" value="2026-05-18 17:23:18" />
+              <option name="uri" value="" />
             </ReqHistory>
           </value>
         </entry>
         <entry key="9">
           <value>
             <ReqHistory>
-              <option name="body" value="{&#10;  &quot;id&quot;: 0,&#10;  &quot;name&quot;: &quot;&quot;,&#10;  &quot;surname&quot;: &quot;&quot;,&#10;  &quot;email&quot;: &quot;&quot;,&#10;  &quot;address&quot;: &quot;&quot;,&#10;  &quot;alerting&quot;: false,&#10;  &quot;energyAlertingThreshold&quot;: 0&#10;}" />
+              <option name="body" value="{&#10;  &quot;deviceId&quot;: 15,&#10;  &quot;energyConsumed&quot;: 0.033,&#10;  &quot;timestamp&quot;: &quot;2026-05-18T15:23:18.296Z&quot;&#10;}" />
               <option name="contentType" value="application/json" />
               <option name="fileNames">
                 <array />
@@ -232,24 +226,22 @@
                   <entry key="Content-Type" value="application/json" />
                 </map>
               </option>
-              <option name="host" value="http://127.0.0.1:8080" />
+              <option name="host" value="http://127.0.0.1:8082/api/v1/ingestion" />
               <option name="id" value="9" />
-              <option name="method" value="PUT" />
+              <option name="method" value="POST" />
               <option name="params">
-                <map>
-                  <entry key="id" value="0" />
-                </map>
+                <map />
               </option>
-              <option name="res" value="User not found" />
-              <option name="time" value="2026-05-16 19:09:41" />
-              <option name="uri" value="/api/v1/user/99" />
+              <option name="res" value="&lt;html&gt;&lt;body&gt;&lt;h1&gt;Whitelabel Error Page&lt;/h1&gt;&lt;p&gt;This application has no explicit mapping for /error, so you are seeing this as a fallback.&lt;/p&gt;&lt;div id='created'&gt;Mon May 18 17:24:00 CEST 2026&lt;/div&gt;&lt;div&gt;There was an unexpected error (type=Internal Server Error, status=500).&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;" />
+              <option name="time" value="2026-05-18 17:24:00" />
+              <option name="uri" value="" />
             </ReqHistory>
           </value>
         </entry>
         <entry key="10">
           <value>
             <ReqHistory>
-              <option name="body" value="{&#10;  &quot;id&quot;: 0,&#10;  &quot;name&quot;: &quot;&quot;,&#10;  &quot;surname&quot;: &quot;&quot;,&#10;  &quot;email&quot;: &quot;&quot;,&#10;  &quot;address&quot;: &quot;&quot;,&#10;  &quot;alerting&quot;: false,&#10;  &quot;energyAlertingThreshold&quot;: 0&#10;}" />
+              <option name="body" value="{&#10;  &quot;deviceId&quot;: 15,&#10;  &quot;energyConsumed&quot;: 0.033,&#10;  &quot;timestamp&quot;: &quot;2026-05-18T15:23:18.296Z&quot;&#10;}" />
               <option name="contentType" value="application/json" />
               <option name="fileNames">
                 <array />
@@ -259,24 +251,22 @@
                   <entry key="Content-Type" value="application/json" />
                 </map>
               </option>
-              <option name="host" value="http://127.0.0.1:8080" />
+              <option name="host" value="http://127.0.0.1:8082/api/v1/ingestion" />
               <option name="id" value="10" />
-              <option name="method" value="PUT" />
+              <option name="method" value="POST" />
               <option name="params">
-                <map>
-                  <entry key="id" value="0" />
-                </map>
+                <map />
               </option>
-              <option name="res" value="User not found" />
-              <option name="time" value="2026-05-16 19:09:42" />
-              <option name="uri" value="/api/v1/user/99" />
+              <option name="res" value="" />
+              <option name="time" value="2026-05-19 14:12:35" />
+              <option name="uri" value="" />
             </ReqHistory>
           </value>
         </entry>
         <entry key="11">
           <value>
             <ReqHistory>
-              <option name="body" value="{&#10;  &quot;id&quot;: 0,&#10;  &quot;name&quot;: &quot;&quot;,&#10;  &quot;surname&quot;: &quot;&quot;,&#10;  &quot;email&quot;: &quot;&quot;,&#10;  &quot;address&quot;: &quot;&quot;,&#10;  &quot;alerting&quot;: false,&#10;  &quot;energyAlertingThreshold&quot;: 0&#10;}" />
+              <option name="body" value="{&#10;  &quot;deviceId&quot;: 15,&#10;  &quot;energyConsumed&quot;: 0.033,&#10;  &quot;timestamp&quot;: &quot;2026-05-18T15:23:18.296Z&quot;&#10;}" />
               <option name="contentType" value="application/json" />
               <option name="fileNames">
                 <array />
@@ -286,17 +276,15 @@
                   <entry key="Content-Type" value="application/json" />
                 </map>
               </option>
-              <option name="host" value="http://127.0.0.1:8080" />
+              <option name="host" value="http://127.0.0.1:8082/api/v1/ingestion" />
               <option name="id" value="11" />
-              <option name="method" value="PUT" />
+              <option name="method" value="POST" />
               <option name="params">
-                <map>
-                  <entry key="id" value="0" />
-                </map>
+                <map />
               </option>
-              <option name="res" value="User not found" />
-              <option name="time" value="2026-05-16 19:10:08" />
-              <option name="uri" value="/api/v1/user/929" />
+              <option name="res" value="" />
+              <option name="time" value="2026-05-19 14:14:41" />
+              <option name="uri" value="" />
             </ReqHistory>
           </value>
         </entry>
@@ -1145,8 +1133,8 @@
     </option>
     <option name="point">
       <AtomicInteger>
-        <option name="opaque" value="6" />
-        <option name="plain" value="6" />
+        <option name="opaque" value="12" />
+        <option name="plain" value="12" />
       </AtomicInteger>
     </option>
   </component>
